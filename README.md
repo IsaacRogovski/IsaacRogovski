@@ -15,7 +15,6 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.shion.dev/api?username=IsaacRogovski&theme=transparent&hide_border=false&include_all_commits=false&count_private=false" />
-  <img height="180em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=IsaacRogovski&theme=transparent&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
+  <img height="200em" src="https://github-readme-stats.vercel.app/api?username=IsaacRogovski&theme=github_dark&show_icons=true" alt="GitHub Stats" />
+  <img height="200em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=IsaacRogovski&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
 </p>
-
